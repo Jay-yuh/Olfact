@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="128" fill="#090708" />
+  <rect x="24" y="24" width="464" height="464" rx="104" stroke="#332529" stroke-width="8" fill="#171214" />
+  <!-- Minimalist Perfume Flacon Silhouette -->
+  <!-- Cap -->
+  <rect x="220" y="110" width="72" height="50" rx="10" fill="#70020F" stroke="#FFDEE2" stroke-width="4" stroke-opacity="0.3"/>
+  <!-- Neck -->
+  <rect x="236" y="160" width="40" height="24" fill="#332529" />
+  <!-- Bottle Body -->
+  <rect x="156" y="184" width="200" height="220" rx="28" fill="#221A1D" stroke="#70020F" stroke-width="6" />
+  <!-- Inner Liquid / Glow -->
+  <path d="M176 260 C210 250, 302 270, 336 260 L336 380 C336 392, 326 400, 314 400 L198 400 C186 400, 176 392, 176 380 Z" fill="#70020F" fill-opacity="0.6"/>
+  <!-- Minimalist Beaker / Pipette Drop Accent -->
+  <circle cx="256" cy="320" r="14" fill="#FFDEE2" />
+</svg>

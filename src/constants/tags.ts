@@ -1,0 +1,28 @@
+export const DEFAULT_SUGGESTIONS = [
+  // Scent Character / Profiles
+  'Woody',
+  'Fresh',
+  'Floral',
+  'Musky',
+  'Powdery',
+  'Aquatic',
+  'Leather',
+  'Resinous',
+  'Amber',
+  'Spicy',
+  'Creamy',
+  'Citrus',
+  'Green',
+  'Smoky',
+  'Gourmand',
+  // Vibe & Occasion
+  'Comforting',
+  'Cozy',
+  'Relaxing',
+  'Daily Wear',
+  'Office',
+  'Casual',
+  'Formal',
+  'Date Night',
+  'Gym',
+];

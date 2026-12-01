@@ -1,0 +1,150 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-primary: #090708;
+    --bg-secondary: #0D0A0B;
+    --bg-surface: #171214;
+    --bg-elevated: #221A1D;
+    --border-subtle: #332529;
+    --accent-primary: #70020F;
+    --accent-hover: #9E0B1E;
+    --accent-soft: #FFDEE2;
+    --text-primary: #FFF7F8;
+    --text-secondary: #B8A5A9;
+    --state-unrated: #2A1F23;
+  }
+
+  body {
+    background-color: #090708;
+    color: #FFF7F8;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* Custom range slider styling matching the tactile oxblood design system */
+input[type=range] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  background: transparent;
+}
+
+input[type=range]:focus {
+  outline: none;
+}
+
+/* Track */
+input[type=range]::-webkit-slider-runnable-track {
+  width: 100%;
+  height: 4px;
+  cursor: pointer;
+  background: #332529;
+  border-radius: 9999px;
+}
+
+input[type=range]::-moz-range-track {
+  width: 100%;
+  height: 4px;
+  cursor: pointer;
+  background: #332529;
+  border-radius: 9999px;
+}
+
+/* Thumb */
+input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  background: #70020F;
+  border: 2px solid #FFDEE2;
+  cursor: pointer;
+  margin-top: -8px;
+  box-shadow: 0 0 8px rgba(112, 2, 15, 0.6);
+  transition: transform 0.1s ease, background-color 0.15s ease;
+}
+
+input[type=range]::-moz-range-thumb {
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  background: #70020F;
+  border: 2px solid #FFDEE2;
+  cursor: pointer;
+  box-shadow: 0 0 8px rgba(112, 2, 15, 0.6);
+  transition: transform 0.1s ease, background-color 0.15s ease;
+}
+
+input[type=range]:active::-webkit-slider-thumb {
+  transform: scale(1.15);
+  background: #9E0B1E;
+}
+
+/* Hide scrollbar for clean horizontal tag rows while keeping functionality */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* iOS Safe Area Padding Support */
+.safe-bottom {
+  padding-bottom: max(16px, env(safe-area-inset-bottom));
+}
+
+.safe-top {
+  padding-top: max(12px, env(safe-area-inset-top));
+}
+
+/* ========== Print Styles ========== */
+
+/* Normally hide the print-only journal container */
+.print-only {
+  display: none !important;
+}
+
+@media print {
+  /* Hide the entire app shell */
+  #root {
+    display: none !important;
+  }
+
+  /* Light, high-contrast print theme with natural multi-page flow */
+  html,
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+    height: auto !important;
+    overflow: visible !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+
+  /* Show only the print journal portal in normal block flow for multi-page support */
+  .print-only {
+    display: block !important;
+    position: static !important;
+    width: 100% !important;
+    background: #ffffff !important;
+    color: #111111 !important;
+  }
+
+  /* Prevent individual test cards from being split across pages */
+  .print-test-card {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  /* Page margins */
+  @page {
+    margin: 16mm 14mm;
+  }
+}
